@@ -1,0 +1,22 @@
+{
+  "first_number": 397,
+  "per_row": 3,
+  "frames": [
+    {
+      "file": "demo-images/01-cove.png",
+      "caption": "Cove · warm light"
+    },
+    {
+      "file": "demo-images/02-ridge.png",
+      "caption": "Ridge · wide angle"
+    },
+    {
+      "file": "demo-images/03-dune.png",
+      "caption": "Dune · evening study"
+    },
+    {
+      "file": "demo-images/04-bay.png",
+      "caption": "Bay · cool color grade"
+    }
+  ]
+}
